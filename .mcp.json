@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "speediyo-vendor-connect": {
+      "type": "http",
+      "url": "https://vendor.speediyo.com/mcp"
+    }
+  }
+}
