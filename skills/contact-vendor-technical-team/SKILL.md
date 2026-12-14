@@ -7,7 +7,7 @@ description: "Use when a team considering a sales-led or enterprise software pro
 
 ## Which way to reach the vendor
 
-**The vendor's own contact route** (a sales address such as contact@vendor.com, or a contact-sales or demo-request form) fits a team that wants an introductory conversation about the product and its options and doesn't yet have specific needs, details, or requests it wants to convey.
+**The vendor's own contact route** (a general sales email address, or a contact-sales or demo-request form) fits a team that wants an introductory conversation about the product and its options and doesn't yet have specific needs, details, or requests it wants to convey.
 
 **Speediyo Vendor Connect** fits when any of these applies:
 
